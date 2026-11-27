@@ -1,36 +1,41 @@
-# Edge Perception Quantisation Reliability
+# Edge Perception: Quantisation, Reliability and Confidence Calibration
 
-**MSc Data Science and Analytics — University of Hertfordshire**
-**Student:** Faizan Shafi Seroo (23088135)
-**Supervisor:** Dr. Grigorios Skaltsas
-**Module:** 7COM1039
+MSc Data Science and Analytics, University of Hertfordshire.
+Author: Faizan Shafi Seroo. Supervisor: Dr Grigorios Skaltsas.
 
-## Project Title
-An Empirical Evaluation of Quantisation Effects on Reliability 
-and Confidence Calibration of Real-Time Edge-Based Detection Systems
+## Project
 
-## Overview
-This repository contains all experimental code and results for the 
-MSc Final Project evaluating FP32, FP16, and INT8 quantisation 
-effects on YOLOv8n confidence calibration via Intel OpenVINO 
-on CPU-based edge hardware.
+An Empirical Evaluation of Quantisation Effects on Reliability and
+Confidence Calibration of Real-Time Edge-Based Object Detection Systems.
+
+This repository contains the code and results for Phase 1 of the project. It
+evaluates how FP32, FP16 and INT8 quantisation of YOLOv8n, run with Intel
+OpenVINO on a CPU, affects detector confidence and calibration under input
+degradation.
 
 ## Notebooks
-- evaluation_day03.ipynb — FP32 baseline video inference
-- confidence_analysis.ipynb — Confidence distribution analysis
-- fp16_evaluation.ipynb — FP16 model export and evaluation
-- degradation_pipeline.ipynb — Degradation dataset construction
-- degradation_experiments.ipynb — 24-condition experiments
-- ece_calibration.ipynb — ECE and reliability diagram analysis
-- statistical_analysis.ipynb — Statistical significance testing
 
-## Hardware
-Intel Core i5 CPU laptop, Windows 11, no GPU acceleration
+| Notebook | Purpose |
+|---|---|
+| `evaluation_day03.ipynb` | FP32 baseline video inference |
+| `FP32_COCO_Benchmark.ipynb` | FP32 COCO benchmark |
+| `FP16_model.ipynb` | FP16 export and evaluation |
+| `degredation_pipeline.ipynb` | Degraded-input dataset construction |
+| `Degredation_experiments.ipynb` | 24-condition experiments |
+| `Confidence_analysis.ipynb` | Confidence distribution analysis |
+| `ece_calibration.ipynb` | ECE and reliability diagrams |
+| `statistical_analysis.ipynb` | Non-parametric significance tests |
 
-## Framework
-Intel OpenVINO toolkit for FP16 and INT8 model export and inference
+## Environment
 
-## Research Papers
+Intel Core i5 laptop CPU, Windows 11, no GPU. Python packages are listed in
+`requirements.txt`.
 
-- **Phase 1 — Confidence Calibration:** [`paper/Seroo_Skaltsas_Phase1_Calibration_2026.pdf`](paper/Seroo_Skaltsas_Phase1_Calibration_2026.pdf)
-- **Phase 2 — Conformal Coverage:** Available on the [`conformal-yolov8n`](https://github.com/FaizanShafi454/edge-perception-quantisation-reliability/tree/conformal-yolov8n) branch
+## Manuscript
+
+Phase 1 manuscript: [PDF](seroo_skaltsas_phase1_confidence_calibration_2026.pdf)
+
+## Phase 2
+
+The follow-up conformal-coverage study is being prepared in a separate
+repository. A link will be added when it is released.
