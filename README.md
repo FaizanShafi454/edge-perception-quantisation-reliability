@@ -37,5 +37,5 @@ Phase 1 manuscript: [PDF](seroo_skaltsas_phase1_confidence_calibration_2026.pdf)
 
 ## Phase 2
 
-The follow-up conformal-coverage study is being prepared in a separate
-repository. A link will be added when it is released.
+The follow-up conformal-coverage study is in a separate repository:
+[conformal-coverage-quantised-yolov8n](https://github.com/FaizanShafi454/conformal-coverage-quantised-yolov8n).
